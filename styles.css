@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+:root { --bg:#0b0c0e; --fg:#e5e7eb; --muted:#9ca3af; --primary:#7c3aed; --danger:#ef4444; --border:#1f2937; }
+@media (prefers-color-scheme: light) {
+  :root { --bg:#ffffff; --fg:#111827; --muted:#6b7280; --primary:#6d28d9; --danger:#dc2626; --border:#e5e7eb; }
+}
+html, body { height: 100%; }
+body {
+  margin: 0; font: 16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--fg); background: var(--bg);
+}
+.container { max-width: 720px; margin: 48px auto; padding: 0 16px; }
+h1 { margin: 0 0 16px; font-size: 28px; }
+.task-form { display: flex; gap: 8px; margin: 12px 0 16px; }
+.task-form input { flex: 1; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: transparent; color: var(--fg); }
+.task-form button { padding: 10px 14px; border: 1px solid var(--primary); background: var(--primary); color: #fff; border-radius: 8px; cursor: pointer; }
+.toolbar { display: flex; gap: 12px; align-items: center; justify-content: space-between; margin: 12px 0 8px; }
+.filters { display: inline-flex; gap: 6px; }
+.filters button { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: var(--fg); cursor: pointer; }
+.filters button.active { border-color: var(--primary); color: #fff; background: var(--primary); }
+.search { flex: 0 1 240px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; background: transparent; color: var(--fg); }
+.task-list { list-style: none; padding: 0; margin: 12px 0; }
+.task-list li { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 10px; margin-bottom: 8px; }
+.task-list li.completed span { text-decoration: line-through; color: var(--muted); }
+.task-list label { display: flex; gap: 10px; align-items: center; }
+.task-list .icon { border: 1px solid var(--border); background: transparent; color: var(--fg); padding: 6px 8px; border-radius: 8px; cursor: pointer; }
+.task-list .icon.danger { border-color: var(--danger); color: #fff; background: var(--danger); }
+.footer { display: flex; align-items: center; justify-content: space-between; margin-top: 12px; }
+.footer .danger { border: 1px solid var(--danger); color: #fff; background: var(--danger); padding: 8px 12px; border-radius: 8px; cursor: pointer; }
+.empty { color: var(--muted); margin: 16px 0; }
